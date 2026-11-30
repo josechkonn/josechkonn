@@ -42,7 +42,7 @@ def window(x, y, w, h, cls, lines):
 
 
 def pill(x, y, text, size, pad=18):
-    w = len(text) * size * 0.58 + pad * 2
+    w = len(text) * size * 0.62 + pad * 2
     return (f'<rect x="{x}" y="{y}" width="{w:.0f}" height="{size*2}" rx="{size}" class="pill" stroke-width="1.5"/>'
             f'<text x="{x+pad}" y="{y+size*1.36:.0f}" font-size="{size}" class="mono mu">{escape(text)}</text>'), w
 
@@ -60,11 +60,11 @@ def header(mobile):
              '<text x="56" y="210" font-size="92" font-weight="800" class="sans fg" letter-spacing="-3">Jose Chacón<tspan class="ac">.</tspan></text>',
              '<text x="60" y="262" font-size="28" class="sans mu">Hago apps para macOS, herramientas</text>',
              '<text x="60" y="300" font-size="28" class="sans mu">que uso a diario y alguna que otra web.</text>']
-        p1, w1 = pill(60, 336, "Táchira, VE", 17)
+        p1, w1 = pill(60, 336, "San Juan de Colón, Táchira, VE", 17)
         p2, _ = pill(60 + w1 + 12, 336, "ahora: TRAMA Studio", 17)
         b += [p1, p2]
     else:
-        W, H = 800, 820
+        W, H = 800, 860
         b = [f'<rect width="{W}" height="{H}" rx="28" class="bg"/>',
              '<circle cx="400" cy="210" r="200" class="glow"/>',
              window(210, 60, 300, 190, "f1", [(180, True), (230, False), (150, False)]),
@@ -74,8 +74,8 @@ def header(mobile):
              '<text x="50" y="570" font-size="96" font-weight="800" class="sans fg" letter-spacing="-3">Jose Chacón<tspan class="ac">.</tspan></text>',
              '<text x="56" y="634" font-size="36" class="sans mu">Hago apps para macOS, herramientas</text>',
              '<text x="56" y="680" font-size="36" class="sans mu">que uso a diario y alguna web.</text>']
-        p1, w1 = pill(56, 718, "Táchira, VE", 24)
-        p2, _ = pill(56 + w1 + 14, 718, "ahora: TRAMA Studio", 24)
+        p1, w1 = pill(56, 718, "San Juan de Colón, Táchira, VE", 24)
+        p2, _ = pill(56, 780, "ahora: TRAMA Studio", 24)
         b += [p1, p2]
     return svg(W, H, "".join(b), title)
 
