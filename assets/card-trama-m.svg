@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img" aria-label="TRAMA Studio: Estudio de video con IA para escritorio."><title>TRAMA Studio: Estudio de video con IA para escritorio.</title><style>
+.bg{fill:#ffffff} .card{fill:#f6f8fa;stroke:#d0d7de} .fg{fill:#1f2328} .mu{fill:#59636e}
+.pill{fill:#ffffff;stroke:#d0d7de} .win{fill:#ffffff;stroke:#d0d7de} .bar{fill:#eef1f4} .ln{fill:#d8dee4}
+.ac{fill:#e5383b} .acs{stroke:#e5383b} .glow{fill:#e5383b;opacity:.10}
+.sans{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif} .mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+.f1{animation:fl 6s ease-in-out infinite} .f2{animation:fl 6s ease-in-out -2s infinite} .f3{animation:fl 6s ease-in-out -4s infinite}
+@keyframes fl{50%{transform:translateY(-8px)}}
+.blink{animation:bk 1.1s steps(1) infinite} @keyframes bk{50%{opacity:0}}
+@media (prefers-color-scheme: dark){
+.bg{fill:#0d1117} .card{fill:#151b23;stroke:#2a313c} .fg{fill:#f0f6fc} .mu{fill:#9198a1}
+.pill{fill:#0d1117;stroke:#2a313c} .win{fill:#151b23;stroke:#2a313c} .bar{fill:#1c232d} .ln{fill:#2a313c}
+.ac{fill:#ff4d4f} .acs{stroke:#ff4d4f} .glow{fill:#ff4d4f;opacity:.14}
+}
+</style><rect x="2" y="2" width="796" height="296" rx="32" class="card" stroke-width="2"/><text x="44" y="88" font-size="29" class="mono ac">01</text><text x="108" y="89" font-size="52" font-weight="700" class="sans fg" letter-spacing="-1">TRAMA Studio</text><path d="M718 56h32v32M750 56l-35 35" class="acs" stroke-width="4.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="44" y="157" font-size="36" class="sans mu">Estudio de video con IA para escritorio.</text><rect x="485" y="56" width="137" height="44" rx="22" class="glow"/><circle cx="499" cy="77" r="6" class="ac blink"/><text x="522" y="85" font-size="22" class="mono ac">en curso</text><rect x="44" y="212.5" width="143" height="44" rx="22" class="pill" stroke-width="1.5"/><text x="64.3" y="242" font-size="22" class="mono mu">Electron</text><rect x="201.18" y="212.5" width="168" height="44" rx="22" class="pill" stroke-width="1.5"/><text x="221.48000000000002" y="242" font-size="22" class="mono mu">TypeScript</text><rect x="383.88" y="212.5" width="92" height="44" rx="22" class="pill" stroke-width="1.5"/><text x="404.18" y="242" font-size="22" class="mono mu">Vite</text></svg>
